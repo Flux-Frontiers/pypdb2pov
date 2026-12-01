@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Flux-Frontiers/pypdb2pov/main/assets/pypdb2pov_banner.png" alt="pypdb2pov" width="720"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Flux-Frontiers/pypdb2pov/main/assets/pypdb2pov_banner.png">
+    <img src="https://raw.githubusercontent.com/Flux-Frontiers/pypdb2pov/main/assets/pypdb2pov_banner_paper.png" alt="pypdb2pov" width="720"/>
+  </picture>
 </p>
 
 [![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue.svg)](https://www.python.org/)
